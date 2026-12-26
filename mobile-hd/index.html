@@ -325,7 +325,7 @@ $('talk').addEventListener('touchmove',e=>e.stopPropagation(),{passive:true});$(
 
 		<div id="status">
 			<img id="status-splash" class="show-image--true fullsize--true use-filter--true" src="index.png" alt="">
-			<small>SEASON ONE &nbsp; / &nbsp; THE VISITORS</small><b>BLACK FILE</b><button class="hot" style="min-width:180px" id="openGame">Play HD</button><p id="loading">Mobile HD · 2.7</p><progress id="status-progress"></progress>
+			<small>SEASON ONE &nbsp; / &nbsp; THE VISITORS</small><b>BLACK FILE</b><button class="hot" style="min-width:180px" id="openGame">Play HD</button><p id="loading">Mobile HD · 2.8</p><progress id="status-progress"></progress>
 			<p>Landscape &nbsp; · &nbsp; Touch controls<br>Progress saves in this browser on this device.</p><div id="status-notice"></div>
 		</div>
 
@@ -333,7 +333,7 @@ $('talk').addEventListener('touchmove',e=>e.stopPropagation(),{passive:true});$(
 const splash=document.getElementById('status');splash.style.visibility='visible';
 document.getElementById('openGame').onclick=function(){this.hidden=true;this.disabled=true;document.getElementById('loading').textContent='1 / 3   Starting engine…';const lib=document.createElement('script');lib.onload=boot;lib.onerror=()=>document.getElementById('loading').textContent='Unable to download engine. Check your connection and reload.';lib.src='index.js';document.head.appendChild(lib)};
 function boot(){
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":0,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"mainPack":"hd27.pck","fileSizes":{"hd27.pck":63793016,"index.wasm":38034280},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":0,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"mainPack":"hd28.pck","fileSizes":{"hd28.pck":63799740,"index.wasm":38034280},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 document.getElementById('canvas').addEventListener('webglcontextlost',()=>{const p=document.createElement('div');p.style='position:fixed;inset:0;z-index:20;background:#081519;color:#fff;text-align:center;padding:15vh 10vw;font:18px system-ui';p.textContent='Graphics stopped. Reopen the game in Safari and choose Continue to return to your last checkpoint.';document.body.appendChild(p);});
